@@ -35,11 +35,11 @@ python -m unittest discover -s tests -v
 
 | 研究问题 | 观察与记录 |
 |---|---|
-| 关掉模型后还能找回信息吗？ | [首次提问](results/basic/before.txt) → [读取保存的笔记后](results/basic/after.txt) |
-| 能区分谁喜欢什么吗？ | [图中五条关系](results/graph/03_记忆图.json) → [错误路线](results/routes/4_查找.txt) → [引导拆题后的答案](results/split/09_最终回答.txt) |
-| 小林改喝无糖后还能查到过去吗？ | [保留两个版本](results/history/02_带历史的图.json) → [比较变化](results/history/05_问答.txt) |
-| 答应买等于买好了吗？ | [最初的误判](results/working/163258.txt) → [调整后的进度](results/working/实验记录.txt) |
-| 记住规则就会照做吗？ | [保存的动作顺序](results/procedure/02_规则.json) → [重复确认口味的错误](results/procedure/08_选动作2.txt) |
+| 关掉模型后信息的存储 | [首次提问](results/basic/before.txt) → [读取保存的笔记后](results/basic/after.txt) |
+| 对人物偏好的区分 | [图中五条关系](results/graph/03_记忆图.json) → [错误路线](results/routes/4_查找.txt) → [引导拆题后的答案](results/split/09_最终回答.txt) |
+| 偏好改变后对旧值的查询 | [保留两个版本](results/history/02_带历史的图.json) → [比较变化](results/history/05_问答.txt) |
+| 回答和实际行为的差距 | [最初的误判](results/working/163258.txt) → [调整后的进度](results/working/实验记录.txt) |
+| 记忆和生成回答的一致性 | [保存的动作顺序](results/procedure/02_规则.json) → [重复确认口味的错误](results/procedure/08_选动作2.txt) |
 
 ## 来源与许可
 
