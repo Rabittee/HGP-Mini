@@ -14,7 +14,7 @@ $env:JAN_EMBED = "$env:APPDATA\Jan\data\llamacpp\models\sentence-transformer-min
 python -X utf8 experiments/demo.py
 ```
 
-结果写进本机的 `runs/`，有些步骤重跑会覆盖上次的练习文件。模型参数为 temperature 0，关闭思考，单次回答上限通常为 80 个 token。不同版本的 Jan 后台程序、模型量化和模板可能改变输出。模型格式不符时先看该步的文本记录。
+结果写进本机的 `runs/`，有些步骤重跑会覆盖上次的练习文件。模型参数为 temperature 0，关闭思考，单次回答上限通常为 80 个 token。不同版本的 Jan 后台程序、模型量化和模板可能改变输出。
 
 ## 重跑十题检索对照
 
@@ -31,7 +31,7 @@ python -X utf8 main.py runs/rerank_test/RUN_ID
 
 ## 按顺序探索其他实验
 
-以下各行均在根目录执行 `python -X utf8 experiments/脚本名.py`。同一行从左到右执行。这里只模拟聊天和决策，不会购买商品。
+以下各行均在根目录执行 `python -X utf8 experiments/脚本名.py`。同一行从左到右执行。
 
 | 顺序 | 脚本与参数 | 检查什么 |
 |---|---|---|
@@ -42,7 +42,7 @@ python -X utf8 main.py runs/rerank_test/RUN_ID
 | 5 | `working.py` → `working.py strict` → `working.py filtered` | 对照三种提醒方式，最后用程序跳过已送达任务 |
 | 6 | `procedure.py` → `procedure_test_run.py RUN_ID` | 用本行第一步的时间戳重读规则，比较提供和省略规则的效果 |
 
-这些是独立的小实验。朋友关系按双向查找，时间阶段、任务状态选项和部分查找步骤由程序规定。提示词里出现的偏好不代表实际购买事实。分步查找失败时不要把缺失的记录当成成功回答。
+这些是独立的小实验。朋友关系按双向查找，时间阶段、任务状态选项和部分查找步骤由程序规定。
 
 ## 来源
 
