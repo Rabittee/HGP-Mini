@@ -1,0 +1,44 @@
+{
+  "id": "9b9e6e33acfc461bb8f8da2b876e8ec9",
+  "title": "",
+  "if_conditions": [
+    "适用场景：给朋友买饮料前的决策流程"
+  ],
+  "then_steps": [
+    "确认对方的口味",
+    "确认预算",
+    "最后才下单"
+  ],
+  "tree": {
+    "type": "sequence",
+    "steps": [
+      {
+        "type": "action",
+        "text": "确认对方的口味"
+      },
+      {
+        "type": "action",
+        "text": "确认预算"
+      },
+      {
+        "type": "action",
+        "text": "最后才下单"
+      }
+    ]
+  },
+  "tags": [],
+  "source_text": "以后给朋友买饮料之前，先确认对方的口味，再确认预算，最后才下单。",
+  "meta": {},
+  "embedding": null,
+  "usage_count": 0,
+  "success_count": 0,
+  "priority": 1.0,
+  "version_group_id": "",
+  "version": 1,
+  "status": "active",
+  "valid_from": "",
+  "valid_to": "",
+  "supersedes": "",
+  "conflict_type": "",
+  "last_hit_at": ""
+}
